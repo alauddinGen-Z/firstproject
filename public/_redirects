@@ -1,0 +1,6 @@
+# Netlify Redirects
+# Serve index.html for the root
+/   /index.html   200
+
+# Allow Next.js to handle 404s with its generated 404.html
+/*  /404.html  404

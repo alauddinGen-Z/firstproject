@@ -55,7 +55,7 @@ export default function Contact() {
              <div>
                <h3 className="text-2xl font-bold text-white mb-4">Contact Me</h3>
                <p className="text-gray-400">
-                 I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.
+               I&apos;m always open to discussing new projects, creative ideas, or opportunities to be part of your visions.
                </p>
              </div>
 
